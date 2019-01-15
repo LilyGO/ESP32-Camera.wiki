@@ -6,3 +6,9 @@ If the camera is not fixed to the PCB behind it, a bit of double backed tape hel
 
 todo:
 - Setting up the Arduino IDE for ESP32 development, connecting and loading the other example firmware.
+
+info:
+- use this espressif page for instructions on how to install the esp32 board types:
+https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md
+
+- clone the ESP32-Camera repository into your ~/Ardruino/library directory and reboot your Arduino IDE. You should be able to build upload the examples.
